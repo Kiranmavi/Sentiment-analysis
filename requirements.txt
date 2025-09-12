@@ -15,3 +15,4 @@ unstructured[all-docs]
 pdfminer.six==20221105
 tesseract
 langchain_community
+pytesseract 
